@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.scholiq">
+
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" /> <!-- WebRTC specific permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" /> <!-- Optional permissions for WebRTC -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".activity.common.pickuptransport.create.PickUpDropActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.pickuptransport.view.PickUpDropView"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.pickuptransport.create.PickupAuthorizationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.message.chat.ChatListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.message.conference.RoomActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.message.chat.ChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.message.conference.VideoConference"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.syllabus.ViewSyllabusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.syllabus.CreateSyllabusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.gallary.view.FullscreenImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.profile.StudentProfileActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.scholiq.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".activity.common.notificationactivity.ViewNotification"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.notificationactivity.NotificationCreation"
+            android:exported="false" />
+
+        <service
+            android:name=".activity.common.notificationactivity.MyFirebaseMessagingService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".activity.common.gallary.create.CreateMediaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.transport.common.view.ViewTransportLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.transport.common.create.CreateTransportLocationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.admin.salary.ViewSalaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.exam.create.CreateExamActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.timetable.CreateTimeTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.timetable.ViewTimeTableActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.attendance.StaffAttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.leave.ApprovedLeaveForStaffActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.transport.TransportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.admin.salary.CreateSalaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.admin.fee.FeeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.admin.AdminHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.studyMaterial.CreateStudyMaterialActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.studyMaterial.SubjectActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.studyMaterial.PDFActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.leave.ApprovedLeaveStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.leave.ApplyLeaveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.staff.grade.MarksUploadActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.attendance.AttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.assignmentdailyactivity.AssignmentDailyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- App Links -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <!-- Replace with your website domain -->
+                <data android:scheme="https" android:host="www.scholiq.com" />
+                <data android:scheme="http" android:host="www.scholiq.com" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.StudentHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.staff.StaffHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.attendance.AttendanceStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.fee.FeesStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.timetable.TimeTableStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.exam.view.ExamViwActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.gallary.view.MediaStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.calendar.SchoolCalendarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.message.mail.MainMailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.studyMaterial.StudyMaterialStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.dailyActivity.DailyActivityDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.student.dailyActivity.MainDailyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.common.PrivacyPolicyActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

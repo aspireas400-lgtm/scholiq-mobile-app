@@ -1,0 +1,26 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+        maven {
+            url = uri("https://raw.githubusercontent.com/alexgreench/google-webrtc/master")
+        }
+        // For WebRTC
+        maven { url = uri('https://google.github.io/jitsi-maven-repository/releases') }
+        // For Socket.IO and other JavaScript-based libraries
+        maven { url = uri('https://oss.sonatype.org/content/repositories/snapshots/') }
+    }
+}
+
+rootProject.name = "My Application"
+include ':app'

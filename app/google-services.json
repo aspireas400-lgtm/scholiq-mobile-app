@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788054960670",
+    "project_id": "scholiq-2c0bb",
+    "storage_bucket": "scholiq-2c0bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788054960670:android:5f060a09b9c88509041c0f",
+        "android_client_info": {
+          "package_name": "com.scholiq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAQnsWha4efn6e2YMPMMhkAubjVly9bak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

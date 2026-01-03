@@ -1,0 +1,55 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Sender -->
+    <TextView
+        android:id="@+id/tvSender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sender"
+        android:hint="@string/hint_sender"
+        android:textStyle="bold"
+        android:textColor="@android:color/black" />
+
+    <!-- Subject -->
+    <TextView
+        android:id="@+id/tvSubject"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/subject"
+        android:hint="@string/hint_subject"
+        android:textColor="@android:color/darker_gray" />
+
+    <!-- Snippet -->
+    <TextView
+        android:id="@+id/tvSnippet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/snippet"
+        android:hint="@string/hint_snippet"
+        android:textColor="@android:color/darker_gray" />
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/date"
+        android:hint="@string/hint_date"
+        android:textColor="@android:color/darker_gray" />
+
+    <!-- Attachments -->
+    <TextView
+        android:id="@+id/tvAttachments"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/attachments"
+        android:hint="@string/hint_attachments"
+        android:textColor="@android:color/holo_blue_light"
+        android:visibility="gone" /> <!-- Initially hidden -->
+
+</LinearLayout>

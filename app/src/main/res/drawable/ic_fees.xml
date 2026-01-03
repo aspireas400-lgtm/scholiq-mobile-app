@@ -1,0 +1,10 @@
+<!-- res/drawable/ic_fees.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M12,2L2,7l10,5l10,-5L12,2zM12,13l10,-5v6c0,5 -4,9 -10,9S2,19 2,14v-6l10,5z" />
+</vector>

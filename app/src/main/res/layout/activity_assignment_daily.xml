@@ -1,0 +1,271 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.common.assignmentdailyactivity.AssignmentDailyActivity">
+
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmer_view_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:visibility="visible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:shimmer_auto_start="true"
+        app:shimmer_duration="1000">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+            <!-- Shimmer Skeleton for Each Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Title Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="18dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.75"
+                        android:elevation="4dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Subject Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Date and Time Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.5"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Teacher Name Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Duplicate shimmer card for list simulation with shadow -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Title Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="18dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.75"
+                        android:elevation="4dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Subject Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Date and Time Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.5"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Teacher Name Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <!-- Shimmer Skeleton for Each Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Title Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="18dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.75"
+                        android:elevation="4dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Subject Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Date and Time Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.5"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Teacher Name Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Duplicate shimmer card for list simulation with shadow -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:background="@android:color/white"
+                app:cardElevation="8dp"
+                app:cardCornerRadius="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Title Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="18dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.75"
+                        android:elevation="4dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Subject Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Date and Time Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.5"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                    <!-- Teacher Name Placeholder with shadow -->
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="14dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#E0E0E0"
+                        app:layout_constraintWidth_percent="0.6"
+                        android:elevation="2dp" /> <!-- Added shadow to the placeholder -->
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:listitem="@layout/item_assignment_daily"
+        android:contentDescription="@string/recycler_view_content_description" />
+
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_add"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/fab_add_content_description"
+        android:hint="@string/fab_hint_text"
+        android:src="@drawable/ic_add"
+        android:tint="@color/white"
+        android:layout_margin="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="6dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

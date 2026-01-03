@@ -1,0 +1,14 @@
+buildscript {
+    dependencies {
+        // Update to the latest safe-args plugin version if necessary
+        classpath libs.androidx.navigation.safe.args.gradle.plugin
+        classpath libs.gradle.v860 // Updated Android Gradle Plugin
+        classpath 'com.google.gms:google-services:4.4.0' // Updated Google Services plugin
+    }
+}
+
+plugins {
+    id 'com.android.application' version '8.12.2' apply false
+    id 'com.android.library' version '8.12.2' apply false
+    alias(libs.plugins.kotlin.android) apply false
+}

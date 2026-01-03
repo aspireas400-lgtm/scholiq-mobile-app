@@ -1,0 +1,22 @@
+<!-- fragment_sent_mail.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- Other UI elements (e.g., RecyclerView for the mail list) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSentMailList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- FrameLayout to load SentMailDetailsFragment within this same tab -->
+    <FrameLayout
+        android:id="@+id/sentMailDetailsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" /> <!-- Initially hidden -->
+
+</LinearLayout>

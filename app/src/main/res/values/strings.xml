@@ -1,0 +1,595 @@
+<resources>
+
+    <!-- Original strings -->
+    <string name="longitude_label">Longitude: ---.------</string>
+    <string name="latitude_label">Latitude: ---.------</string>
+    <string name="start_button">Start Location Sharing</string>
+    <string name="stop_button">Stop Location Sharing</string>
+
+    <!-- Additional strings for modern design -->
+    <string name="header_title">School Transport Tracker</string>
+    <string name="header_subtitle">Real-time location sharing for safe transport</string>
+    <string name="current_location">Current Location</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="status_inactive">Location Sharing Inactive</string>
+    <string name="status_active">Location Sharing Active</string>
+    <string name="last_updated_never">Last updated: Never</string>
+    <string name="last_updated_now">Last updated: Just now</string>
+    <string name="button_start_sharing">Start Location Sharing</string>
+    <string name="button_stop_sharing">Stop Location Sharing</string>
+    <string name="button_sharing_active">Sharing Location...</string>
+
+    <string-array name="authorization_type">
+        <item>Today</item>
+        <item>All</item>
+    </string-array>
+    <string name="pickup_drop_students">Pickup Drop Students</string>
+    <string name="pickup_drop_icon_desc">Pickup Drop Students Icon</string>
+    <string name="toggle_controls">Toggle Controls</string>
+    <string name="stop_conference">Stop Conference</string>
+    <string name="toggle_microphone">Toggle Microphone</string>
+    <string name="toggle_camera">Toggle Camera</string>
+    <string name="toggle_screen_share">Toggle Screen Share</string>
+    <string name="toggle_chat">Toggle Chat</string>
+    <string name="type_message">Type a message…</string>
+    <string name="send_message">Send Message</string>
+    <string name="class_name_label">Class Name</string>
+    <string name="class_name_hint">Enter Class Name</string>
+
+    <string name="section_label">Section</string>
+
+    <string name="roll_label">Roll Number</string>
+    <string name="roll_hint">Enter Roll Number</string>
+
+    <string name="admission_no_label">Admission Number</string>
+    <string name="admission_no_hint">Enter Admission Number</string>
+
+    <string name="teacher_label">Teacher Name</string>
+    <string name="teacher_name_hint">Enter Teacher Name</string>
+
+    <!-- Parent Information Labels -->
+    <string name="parent_label">Parent Information</string>
+
+    <string name="mother_label">Mother</string>
+    <string name="mother_name_hint">Enter Mother Name</string>
+    <string name="mother_mobile_label">Mother Mobile</string>
+    <string name="mother_mobile_hint">Enter Mother Mobile</string>
+    <string name="mother_email_label">Mother Email</string>
+    <string name="mother_email_hint">Enter Mother Email</string>
+
+    <string name="father_label">Father</string>
+    <string name="father_name_hint">Enter Father Name</string>
+    <string name="father_mobile_label">Father Mobile</string>
+    <string name="father_mobile_hint">Enter Father Mobile</string>
+    <string name="father_email_label">Father Email</string>
+    <string name="father_email_hint">Enter Father Email</string>
+
+    <string name="address_label">Address</string>
+    <string name="address_hint">Enter Address</string>
+
+    <!-- Buttons -->
+
+    <!-- Default Avatar -->
+    <string name="default_avatar">Default Avatar</string>
+
+    <string-array name="notification_type_options">
+        <item>All</item>
+        <item>Student</item>
+        <item>Staff</item>
+    </string-array>
+    <string-array name="notification_options">
+        <item>Create Notification</item>
+        <item>View Notification</item>
+    </string-array>
+    <string name="create_notification">Create Notification</string>
+    <string name="view_notification">View Notification</string>
+    <string name="notification_icon_desc">Notification Icon</string>
+    <string name="notification_daily_activity">Notification</string>
+    <string name="select_grade">Select Grade</string>
+    <string name="leave_dialog_title">Select Leave Option</string>
+    <string-array name="leave_options">
+        <item>Apply for Leave</item>
+        <item>Approve Leave</item>
+    </string-array>
+    <string name="apply_leave_selected">Apply Leave selected</string>
+    <string name="approve_leave_selected">Approve Leave selected</string>
+    <string-array name="attendance_options_staff">
+        <item>Your Attendance</item>
+        <item>Take Student Attendance</item>
+        <item>Take Attendance via QR Code</item>
+    </string-array>
+    <string name="take_attendance_qr_code_selected">Take Attendance via QR Code selected</string>
+    <string name="attendance_type_staff">Staff Attendance</string>
+
+    <string name="media_dialog_title">Select Option</string>
+    <string-array name="media_options">
+        <item>View Media</item>
+        <item>Create Media</item>
+    </string-array>
+    <string name="view_media_selected">View Media selected</string>
+    <string name="create_media_selected">Create Media selected</string>
+    <string name="salary_dialog_title">Select Option</string>
+    <string-array name="salary_options">
+        <item>Create Salary</item>
+        <item>View Salary</item>
+    </string-array>
+    <string name="create_salary_selected">Create Salary selected</string>
+    <string name="view_salary_selected">View Salary selected</string>
+
+    <string name="timetable_dialog_title">Select Option</string>
+    <string-array name="timetable_options">
+        <item>View Staff Timetable</item>
+        <item>Create Staff Timetable</item>
+    </string-array>
+    <string name="view_staff_timetable_selected">View Staff Timetable selected</string>
+    <string name="create_staff_timetable_selected">Create Staff Timetable selected</string>
+    <string name="pickup_drop_title">Select PickUp of Student Type</string>
+    <string name="attendance_dialog_title">Select Attendance Type</string>
+    <string-array name="pickup_options">
+        <item>Create Pick Up</item>
+        <item>View Pick Up</item>
+    </string-array>
+    <string name="create_pickup">Create Pick Up</string>
+    <string name="view_pickup">View Pick Up</string>
+    <string-array name="attendance_options">
+        <item>Your Attendance</item>
+        <item>Take Staff Attendance</item>
+        <item>Take Student Attendance</item>
+    </string-array>
+    <string name="your_attendance_selected">Your Attendance selected</string>
+    <string name="take_staff_attendance_selected">Take Staff Attendance selected</string>
+    <string name="take_student_attendance_selected">Take Student Attendance selected</string>
+    <string name="take_qr_code_attendance_selected">Take Attendance via QR Code selected</string>
+
+    <string name="exam_timetable_title">Select Option</string>
+    <string-array name="exam_timetable_options">
+        <item>View Exam Timetable</item>
+        <item>Create Exam Timetable</item>
+        <item>Upload Marks</item>
+    </string-array>
+    <string name="view_exam_timetable_selected">View Exam Timetable selected</string>
+    <string name="create_exam_timetable_selected">Create Exam Timetable selected</string>
+    <string name="upload_marks_selected">Upload Marks selected</string>
+
+    <string name="activity_options_title">Select Activity Type</string>
+    <string-array name="activity_options">
+        <item>Assignment</item>
+        <item>Daily Activity</item>
+    </string-array>
+    <string name="assignment_selected">Assignment</string>
+    <string name="daily_activity_selected">Daily Activity</string>
+    <string name="study_material_options_title">Study Material Options</string>
+    <string name="view_study_material_toast">View study materials</string>
+    <string name="create_study_material_toast">Create new study material</string>
+
+    <string-array name="study_material_options">
+        <item>View Study Material</item>
+        <item>Create Study Material</item>
+    </string-array>
+    <string name="department">Department</string>
+    <string name="position">Position</string>
+    <string name="class_section">Class: X, Section: A</string>
+    <string name="hint_reason">Enter reason (optional)</string>
+    <string name="attendance_status">Attendance Status</string>
+    <string name="roll_no">Roll No: 123</string>
+    <string name="reason_hint">Enter reason</string>
+    <string name="attendance_status_spinner_label">Attendance Status</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_all">Select All</string>
+    <string name="save_attendance">Save Attendance</string>
+
+    <string name="media_type">Type</string>
+    <string name="title_hint">Title</string>
+    <string name="upload_image">UPLOAD IMAGE</string>
+    <string name="video_url_hint">Video URL</string>
+    <string name="description_hint">Description</string>
+    <string name="add_gallery">ADD GALLERY</string>
+    <string name="cancel">CANCEL</string>
+
+    <string name="video_title">Video Title</string>
+    <string name="hint_video_title">Enter video title</string>
+    <string name="exam_type">Exam Type</string>
+    <string name="exam_class">Class</string>
+    <string name="exam_section">Section</string>
+    <string name="expand_text">Expand/Collapse</string>
+    <string name="max_marks_hint">Max Marks *</string>
+    <string name="min_marks_hint">Min Marks *</string>
+    <string name="room_number_hint">Room Number</string>
+    <string name="delete_text">Delete</string>
+    <string name="create_new_exam">Create New Exam</string>
+    <string name="exam_name_hint">Exam Name *</string>
+    <string name="exam_type_hint">Exam Type</string>
+    <string name="class_hint">Class</string>
+    <string name="section_hint">Section</string>
+    <string name="add_subject">Add Subject</string>
+    <string name="start_date_time_hint">Start Date / Time</string>
+    <string name="end_date_time_hint">End Date / Time</string>
+    <string name="duration_hint">Duration (in minutes) *</string>
+    <string name="exam_hall_hint">Exam Hall *</string>
+    <string name="save_exam">SAVE EXAM</string>
+    <string name="leave_type_hint">Leave Type</string>
+    <string name="leave_duration_hint">Leave Duration</string>
+    <string name="half_day_type_hint">Half Day Type</string>
+    <string name="from_date_hint">Select From Date</string>
+    <string name="to_date_hint">Select To Date</string>
+    <string name="submit_leave_button">Submit Leave</string>
+    <string name="no_pending_leave">No pending leave applications</string>
+    <string name="name">Name</string>
+    <string name="leave_type">Leave Type</string>
+    <string name="duration">Duration</string>
+    <string name="from_date">From Date</string>
+    <string name="to_date">To Date</string>
+    <string name="reason">Reason</string>
+    <string name="status">Status</string>
+    <string name="delete_icon">Delete Icon</string>
+    <string name="student_name">Student Name</string>
+    <string name="reason_for_leave">Reason for leave</string>
+    <string name="from">From:</string>
+    <string name="to">To:</string>
+    <string name="leave_duration">Leave Duration:</string>
+    <string name="days">Days</string>
+    <string name="calendar_hint">Select a date to view events</string>
+    <string name="events_list_label">Events:</string>
+    <string name="event_title_label">Event Title:</string>
+    <string name="calendar_type_label">Calendar Type:</string>
+    <string name="start_date_label">Start Date:</string>
+    <string name="end_date_label">End Date:</string>
+    <string name="event_title">Event Title</string>
+    <string name="calendar_type">Type</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="type">Type</string>
+    <string name="description">Description</string>
+    <string name="download">Download</string>
+    <string name="pdf_content_label">PDF Content Available</string>
+    <string name="hint_type">Type (PDF, Video, Assignment, Quiz)</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_class_name">Class Name</string>
+    <string name="hint_solution_url">Solution URL</string>
+    <string name="class_section_teacher">Class: %1$s - Section: %2$s - Teacher: %3$s</string>
+    <string name="day_subject">Day: %1$s - Subject: %2$s</string>
+    <string name="period_time">Period: %1$s - Time From: %2$s - Time To: %3$s</string>
+    <string name="task">Task: %1$s</string>
+    <string name="hint_search">Search</string>
+    <string name="hint_class">Select Class</string>
+    <string name="hint_section">Select Section</string>
+    <string name="select_teacher">Staff/Teacher</string>
+    <string name="select_day">Day</string>
+    <string name="select_period">Period</string>
+
+    <!-- EditText Hints -->
+    <string name="hint_time_from">Time From</string>
+    <string name="hint_time_to">Time To</string>
+    <string name="hint_task">Todays Task</string>
+
+    <!-- Button Text -->
+    <string name="btn_save">SAVE</string>
+    <string name="btn_clear">CLEAR</string>
+
+    <string name="vehicle_selection_hint">Select Vehicle</string>
+    <string name="vehicle_location">Vehicle Location:</string>
+
+    <string name="create_assignment">Create New Assignment / Daily Activity</string>
+    <string name="select_type">Select Type</string>
+    <string name="task_title_hint">Task Title</string>
+    <string name="task_description_hint">Task Description</string>
+    <string name="upload_document">Upload Document</string>
+    <string name="example_file">ExampleFile.pdf</string>
+    <string name="remove">Remove</string>
+
+    <string name="assign_name">Assignment Daily Activity</string>
+    <string name="fab_add_content_description">Add Assignment</string>
+    <string name="recycler_view_content_description">List of assignments</string>
+
+    <!-- Hint Texts -->
+    <string name="fab_hint_text">Click to add a new assignment</string>
+
+    <string-array name="type_options">
+        <item>PDF</item>
+        <item>Video</item>
+        <item>Assignment</item>
+        <item>Quiz</item>
+    </string-array>
+    <string name="name_text">Name</string>
+    <string name="month_text">Month</string>
+    <string name="amount_text">Amount</string>
+
+    <!-- Hint text (if applicable) -->
+    <string name="amount_hint">Enter Amount</string>
+    <!-- Text Resources -->
+    <string name="download_pdf">Download as PDF</string>
+    <string name="download_image">Download as Image</string>
+
+    <!-- Hint Texts -->
+    <string name="month_hint">Select Month</string>
+    <!-- Hint Text Resources (if needed) -->
+    <string name="assignment_title_hint">Enter assignment title</string>
+    <string name="subject_hint">Enter subject name</string>
+    <string name="batch_hint">Enter batch details</string>
+    <string name="due_date_hint">Enter due date</string>
+
+    <string name="assignment_title">Assignment Title</string>
+    <string name="batch">Batch</string>
+    <string name="due_date">Due Date</string>
+    <!-- Spinner Prompts -->
+    <string name="select_subject_hint">Select Subject</string>
+    <!-- Labels for Table Rows -->
+    <string name="subject_label">Subject</string>
+    <string name="exam_name_label">Exam Name</string>
+    <string name="max_marks_label">Max Marks</string>
+    <string name="min_marks_label">Min Marks</string>
+    <string name="theory_label">Theory</string>
+    <string name="practical_label">Practical</string>
+    <string name="total_label">Total</string>
+    <string name="grade_label">Grade</string>
+
+    <!-- EditText Hints -->
+    <string name="theory_hint">Enter Theory Marks</string>
+    <string name="practical_hint">Enter Practical Marks</string>
+    <string name="total_hint">Enter Total Marks</string>
+
+    <string name="back_button">Back</string>
+    <string name="sender_detail">Sender</string>
+    <string name="subject_detail">Subject</string>
+    <string name="date_detail">Date</string>
+    <string name="content_detail">Content</string>
+    <string name="attachments_detail">Attachments</string>
+
+    <string name="search_mail_hint">Search mail</string>
+    <string name="compose_mail">Compose Mail</string>
+    <string name="sender">Sender</string>
+    <string name="hint_sender">Enter sender</string>
+    <string name="subject">Subject</string>
+    <string name="hint_subject">Enter subject</string>
+    <string name="snippet">Snippet</string>
+    <string name="hint_snippet">Enter snippet</string>
+    <string name="date">Date</string>
+    <string name="hint_date">Enter date</string>
+    <string name="attachments">Attachments</string>
+    <string name="hint_attachments">Add attachments</string>
+    <string name="back">Back</string>
+    <string name="sender_avatar">Sender Avatar</string>
+    <string name="more_options">More Options</string>
+    <string name="content">Content</string>
+    <string name="hint_content">Enter content</string>
+    <string name="recipients">Recipients</string>
+    <string name="hint_recipients">Enter recipients</string>
+
+    <string name="day">Day</string>
+    <string name="hint_day">Enter the day</string>
+
+    <string name="period">Period</string>
+    <string name="hint_period">Enter the period</string>
+    <string name="teacher">Teacher</string>
+    <string name="hint_teacher">Enter the teachers name</string>
+    <string name="time">Time</string>
+    <string name="hint_time">Enter the time</string>
+
+    <string name="title">Title</string>
+    <string name="hint_title">Enter the title</string>
+    <string name="date_time">Date and Time</string>
+    <string name="hint_date_time">Enter the date and time</string>
+    <string name="teacher_name">Teacher Name</string>
+    <string name="hint_teacher_name">Enter the teachers name</string>
+
+    <string name="message_subject_title">Message Subject</string>
+    <string name="message_subject_text">Subject goes here</string>
+    <string name="message_subject_hint">Enter the message subject</string>
+
+    <string name="created_date_title">Created Date</string>
+    <string name="created_date_text">Created Date goes here</string>
+    <string name="created_date_hint">Enter the created date</string>
+
+    <string name="message_title">Message</string>
+    <string name="message_text">Message goes here</string>
+    <string name="message_hint">Enter the message</string>
+
+    <string name="docs_title">Docs (Attachment)</string>
+    <string name="docs_text">Attachment link goes here</string>
+    <string name="docs_hint">Enter attachment details</string>
+
+    <string name="staff_name_title">Staff Name</string>
+    <string name="staff_name_text">Staff Name goes here</string>
+    <string name="staff_name_hint">Enter the staff name</string>
+
+    <string name="day_label">Day</string>
+    <string name="day_hint">Enter the day</string>
+    <string name="day_of_week_label">Day of the Week</string>
+    <string name="day_of_week_hint">Enter the day of the week</string>
+    <string name="attendance_status_label">Attendance Status</string>
+    <string name="attendance_status_hint">Enter attendance status</string>
+
+    <string name="present">Present: %1$d</string>
+    <string name="absent">Absent: %1$d</string>
+    <string name="holiday">Holiday: %1$d</string>
+    <string name="leave">Leave: %1$d</string>
+    <string name="half_day">Half-day: %1$d</string>
+    <string name="late">Late: %1$d</string>
+    <string name="percentage">Percentage: %1$d%%</string>
+
+    <!--veiw Salary-->
+    <string name="select_session_hint">Please select a session</string>
+    <string name="select_month_hint">Please select a month</string>
+    <string name="select_staff_hint">Please select a staff member</string>
+    <string name="select_session">Select Session</string>
+    <string name="select_month">Select Month</string>
+    <string name="select_staff">Select Staff</string>
+    <string name="filter">Filter</string>
+    <string name="basic_salary_label">Basic Salary:</string>
+    <string name="deductions_label">Deductions:</string>
+    <string name="net_salary_label">Net Salary:</string>
+    <string name="transaction_id_label">Transaction ID:</string>
+    <string name="comment_label">Comment:</string>
+    <string name="download_button_description">Download</string>
+    <!--create salary-->
+    <string name="select_name">Select Name</string>
+    <string name="month">Month</string>
+    <string name="monthly_salary">Monthly Salary</string>
+    <string name="basic_salary">Basic Salary</string>
+    <string name="deductions">Deductions</string>
+    <string name="net_salary">Net Salary</string>
+    <string name="total_submission">Total Submission</string>
+    <string name="payment_mode">Payment Mode</string>
+    <string name="transaction_id">Transaction ID</string>
+    <string name="comment">Comment</string>
+    <string name="amount_in_words">Amount in Words</string>
+    <string name="upi">UPI</string>
+    <string name="bank_account_number">Bank Account Number</string>
+    <string name="bank_ifsc">Bank IFSC</string>
+    <string name="bank_account_name">Bank Account Name</string>
+    <string name="upload_file">Upload File</string>
+    <string name="save">Save</string>
+    <string name="clear">Clear</string>
+    <!--Staff-->
+    <string name="syllabus">Syllabus</string>
+    <string name="syllabus_hint">Tap to view or manage the syllabus</string>
+    <string name="syllabus_icon_desc">Syllabus Icon</string>
+
+    <!-- Text -->
+    <string name="fees">Fees</string>
+    <string name="fees_icon_desc">Fees Icon</string>
+    <string name="fees_hint">Tap to view fee details</string>
+    <string name="transport">Transport</string>
+    <string name="staff_name">Staff Name</string>
+    <string name="assignment_daily_activity">Assignment / Daily Activity</string>
+    <string name="staff_profile">Profile</string>
+    <string name="attendance">Attendance</string>
+    <string name="salary_slip">Salary Slip</string>
+    <string name="time_table">Time Table</string>
+    <string name="exam_schedule">Exam Schedule</string>
+    <string name="message">Message</string>
+    <string name="chat">Chat</string>
+    <string name="study_material">Study Material</string>
+    <string name="gallery">Gallery</string>
+    <string name="school_calendar">School Calendar</string>
+    <string name="apply_leave">Apply Leave</string>
+    <string name="upload_marks">Upload Marks</string>
+
+    <!-- Descriptions (Content Description for Accessibility) -->
+    <string name="assignment_icon_desc">Assignment Icon</string>
+    <string name="profile_icon_desc">Staff Profile Icon</string>
+    <string name="attendance_icon_desc">Attendance Icon</string>
+    <string name="salary_icon_desc">Salary Slip Icon</string>
+    <string name="timetable_icon_desc">Time Table Icon</string>
+    <string name="exam_icon_desc">Exam Schedule Icon</string>
+    <string name="message_icon_desc">Message Icon</string>
+    <string name="chat_icon_desc">Chat Icon</string>
+    <string name="study_material_icon_desc">Study Material Icon</string>
+    <string name="gallery_icon_desc">Gallery Icon</string>
+    <string name="calendar_icon_desc">School Calendar Icon</string>
+    <string name="leave_icon_desc">Apply Leave Icon</string>
+    <string name="marks_icon_desc">Upload Marks Icon</string>
+    <string name="transport_icon_desc">Transport Icon</string>
+
+
+    <string-array name="media_types">
+        <item>Image</item>
+        <item>Video</item>
+    </string-array>
+    <!--Profile-->
+    <string name="id_label">ID</string>
+    <string name="id_hint">Enter ID</string>
+    <string name="name_label">Name</string>
+    <string name="name_hint">Enter Name</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">Enter Email</string>
+    <string name="phone_label">Phone</string>
+    <string name="phone_hint">Enter Phone</string>
+    <string name="role_label">Role</string>
+    <string name="role_hint">Enter Role</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Enter Password</string>
+    <string name="session_year_label">Session Year</string>
+    <string name="session_year_hint">Enter Session Year</string>
+    <string name="update_button">Update</string>
+    <!--admin dashboard-->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="assignment">Assignment</string>
+    <string name="calendar">Calendar</string>
+    <string name="exam_timetable">Exam Timetable</string>
+    <string name="fee">Fee</string>
+    <string name="profile">Profile</string>
+    <string name="salary">Salary</string>
+    <string name="timetable">TimeTable</string>
+
+    <!-- Language-->
+    <string name="app_name">ScholiQ</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="toggle_password_visibility">Toggle Password Visibility</string>
+    <string name="logging_in">Logging in…</string>
+    <string name="app_logo_desc">School Logo</string>
+    <string-array name="payment_modes">
+        <item>Cash</item>
+        <item>Bank Transfer</item>
+        <item>Cheque</item>
+        <item>Direct Deposit</item>
+        <item>UPI</item>
+        <!-- Add more payment modes as needed -->
+    </string-array>
+    <string-array name="leave_status_options">
+        <item>Pending</item>
+        <item>Approved</item>
+        <item>Rejected</item>
+    </string-array>
+    <string name="submit">Submit</string>
+    <string name="section">Section</string>
+    <string name="select_student">Select Student</string>
+    <string name="exam_name">Exam Name</string>
+    <string name="student_details">Student Details</string>
+    <string name="select_subject">Select Subject</string>
+    <string-array name="attendance_status_options">
+        <item>Present</item>
+        <item>Absent</item>
+        <item>Late</item>
+        <item>Half Day</item>
+        <item>Leave</item>
+        <item>Holiday</item>
+    </string-array>
+    <string name="select_status">Select Attendance</string>
+    <string name="select_class">Select Class</string>
+    <string name="select_section">Select Section</string>
+    <string-array name="message_types">
+        <item>Information</item>
+        <item>Appreciation</item>
+        <item>Warning</item>
+        <item>Announcement</item>
+        <item>Complain</item>
+        <item>Reminder</item>
+    </string-array>
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="select_year">Select Year</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="video_conference">Video Conference\n</string>
+    <string name="no_start_date">No Start Date</string>
+    <string name="no_end_date">No End Date</string>
+    <string name="no_study_materials">No study materials available</string>
+    <string name="study_materials">Study Materials</string>
+    <string name="subjects_count_format">%1$d Subjects • %2$d Materials</string>
+    <string name="error_fetching_materials">Failed to fetch study materials</string>
+    <string name="error_network">Network error occurred</string>
+    <string name="no_classes_available">No classes available</string>
+    <string name="invalid_class_selected">Invalid class selected</string>
+    <string name="no_subjects_for_class">No subjects found for this class</string>
+</resources>

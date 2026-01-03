@@ -1,0 +1,19 @@
+<resources>
+    <array name="class_options">
+        <item>Class 1</item>
+        <item>Class 2</item>
+        <item>Class 3</item>
+    </array>
+
+    <array name="section_options">
+        <item>Section A</item>
+        <item>Section B</item>
+        <item>Section C</item>
+    </array>
+
+    <array name="teacher_options">
+        <item>Teacher 1</item>
+        <item>Teacher 2</item>
+        <item>Teacher 3</item>
+    </array>
+</resources>

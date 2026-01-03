@@ -1,0 +1,257 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_marks"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.staff.grade.MarksUploadActivity">
+
+    <!-- Spinner for Class -->
+    <Spinner
+        android:id="@+id/spinner_class_marks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="24dp"
+        android:prompt="@string/select_class"
+        app:layout_constraintEnd_toStartOf="@id/spinner_section_marks"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Spinner for Section -->
+    <Spinner
+        android:id="@+id/spinner_section_marks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="24dp"
+        android:prompt="@string/section"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/spinner_class_marks"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Spinner for Student Name -->
+    <Spinner
+        android:id="@+id/spinner_student_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="16dp"
+        android:prompt="@string/select_student"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_class_marks" />
+
+    <!-- Spinner for Exam Name -->
+    <Spinner
+        android:id="@+id/spinner_exam_name_marks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="16dp"
+        android:prompt="@string/exam_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_student_name" />
+
+    <!-- Spinner for Subject -->
+    <Spinner
+        android:id="@+id/spinner_subject_marks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:layout_marginTop="16dp"
+        android:prompt="@string/select_subject"
+        android:hint="@string/select_subject_hint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_exam_name_marks" />
+
+    <!-- Table Layout for displaying data vertically -->
+    <TableLayout
+        android:id="@+id/marks_table"
+        android:layout_width="380dp"
+        android:layout_height="418dp"
+        android:layout_margin="8dp"
+        android:stretchColumns="1"
+        app:layout_constraintBottom_toTopOf="@id/submit_button_marks"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_subject_marks">
+
+        <!-- Subject Row -->
+        <TableRow android:id="@+id/row_subject">
+
+            <TextView
+                android:id="@+id/text_subject_label"
+                android:layout_width="207dp"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/subject_label"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_subject_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="Math" />
+        </TableRow>
+
+        <!-- Exam Name Row -->
+        <TableRow android:id="@+id/row_exam_name">
+
+            <TextView
+                android:id="@+id/text_exam_name_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/exam_name_label"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_exam_name_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="Mid Term" />
+        </TableRow>
+
+        <!-- Max Marks Row -->
+        <TableRow android:id="@+id/row_max_marks">
+
+            <TextView
+                android:id="@+id/text_max_marks_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/max_marks_label"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_max_marks_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="0" />
+        </TableRow>
+
+        <!-- Min Marks Row -->
+        <TableRow android:id="@+id/row_min_marks">
+
+            <TextView
+                android:id="@+id/text_min_marks_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/min_marks_label"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/text_min_marks_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:text="0" />
+        </TableRow>
+
+        <!-- Theory Row -->
+        <TableRow android:id="@+id/row_theory">
+
+            <TextView
+                android:id="@+id/text_theory_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/theory_label"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/text_theory_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:hint="@string/theory_hint"
+                android:text="0" />
+        </TableRow>
+
+        <!-- Practical Row -->
+        <TableRow android:id="@+id/row_practical">
+
+            <TextView
+                android:id="@+id/text_practical_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/practical_label"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/text_practical_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:hint="@string/practical_hint"
+                android:text="0" />
+        </TableRow>
+
+        <!-- Total Row -->
+        <TableRow android:id="@+id/row_total">
+
+            <TextView
+                android:id="@+id/text_total_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/total_label"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/text_total_value"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:hint="@string/total_hint"
+                android:text="0" />
+        </TableRow>
+
+        <!-- Grade Row -->
+        <TableRow android:id="@+id/row_grade">
+
+            <TextView
+                android:id="@+id/text_grade_label"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:padding="8dp"
+                android:text="@string/grade_label"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/spinner_grade"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:padding="8dp"
+                android:prompt="@string/select_grade" />
+        </TableRow>
+    </TableLayout>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/submit_button_marks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/submit"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/marks_table" />
+</androidx.constraintlayout.widget.ConstraintLayout>

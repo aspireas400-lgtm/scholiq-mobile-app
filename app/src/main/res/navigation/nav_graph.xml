@@ -1,0 +1,244 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/studentHomeFragment">
+
+    <!-- Student Home Fragment -->
+    <fragment
+        android:id="@+id/studentHomeFragment"
+        android:name="com.scholiq.activity.student.StudentHomeFragment"
+        android:label="Student Home">
+
+        <!-- Actions from Student Home to other fragments -->
+        <action
+            android:id="@+id/action_studentHomeFragment_to_schoolCalendarFragment"
+            app:destination="@id/schoolCalendarFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_attendanceStudentFragment"
+            app:destination="@id/attendanceStudentFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_feesStudentFragment"
+            app:destination="@id/feesStudentFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_timeTableStudentFragment"
+            app:destination="@id/timeTableStudentFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_examScheduleStudentFragment"
+            app:destination="@id/examScheduleStudentFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_mediaStudentFragment"
+            app:destination="@id/mediaStudentFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_mainMailFragment"
+            app:destination="@id/mainMailFragment" />
+
+        <action
+            android:id="@+id/action_studentHomeFragment_to_studyMaterialStudentFragment"
+            app:destination="@id/studyMaterialStudentFragment" />
+
+        <!-- Action to MainDailyActivityFragment with activityType argument -->
+        <action
+            android:id="@+id/action_studentHomeFragment_to_mainDailyActivityFragment"
+            app:destination="@id/mainDailyActivityFragment">
+            <argument
+                android:name="activityType"
+                app:argType="string"
+                app:nullable="false" />
+        </action>
+
+    </fragment>
+
+    <!-- Profile Fragment -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.scholiq.ProfileFragment"
+        android:label="Profile">
+
+        <action
+            android:id="@+id/action_profileFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- AttendanceActivity Fragment -->
+    <fragment
+        android:id="@+id/attendanceStudentFragment"
+        android:name="com.scholiq.activity.student.attendance.AttendanceStudentFragment"
+        android:label="Attendance">
+
+        <action
+            android:id="@+id/action_attendanceStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Fees Fragment -->
+    <fragment
+        android:id="@+id/feesStudentFragment"
+        android:name="com.scholiq.activity.student.fee.FeesStudentFragment"
+        android:label="Fees">
+
+        <action
+            android:id="@+id/action_feesStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Time Table Fragment -->
+    <fragment
+        android:id="@+id/timeTableStudentFragment"
+        android:name="com.scholiq.activity.student.timetable.TimeTableStudentFragment"
+        android:label="Time Table">
+
+        <action
+            android:id="@+id/action_timeTableStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Exam Schedule Fragment -->
+    <fragment
+        android:id="@+id/examScheduleStudentFragment"
+        android:name="com.scholiq.activity.common.exam.ExamScheduleStudentFragment"
+        android:label="Exam Schedule">
+
+        <action
+            android:id="@+id/action_examScheduleStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Media Fragment -->
+    <fragment
+        android:id="@+id/mediaStudentFragment"
+        android:name="com.scholiq.activity.student.gallary.MediaStudentFragment"
+        android:label="Media">
+
+        <action
+            android:id="@+id/action_mediaStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- School Calendar Fragment -->
+    <fragment
+        android:id="@+id/schoolCalendarFragment"
+        android:name="com.scholiq.activity.common.calendar.SchoolCalendarFragment"
+        android:label="School Calendar">
+
+        <action
+            android:id="@+id/action_schoolCalendarFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Main Mail Fragment -->
+    <fragment
+        android:id="@+id/mainMailFragment"
+        android:name="com.scholiq.activity.common.message.mail.MainMailFragment"
+        android:label="Mail">
+
+        <action
+            android:id="@+id/action_mainMailFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+
+        <action
+            android:id="@+id/action_mainMailFragment_to_inboxMailFragment"
+            app:destination="@id/navigation_inbox" />
+
+        <action
+            android:id="@+id/action_mainMailFragment_to_sentMailFragment"
+            app:destination="@id/navigation_sent" />
+    </fragment>
+
+    <!-- Study Material Fragment -->
+    <fragment
+        android:id="@+id/studyMaterialStudentFragment"
+        android:name="com.scholiq.activity.student.studyMaterial.StudyMaterialStudentFragment"
+        android:label="Study Material">
+
+        <action
+            android:id="@+id/action_studyMaterialStudentFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Main Daily Activity Fragment with argument for activityType -->
+    <fragment
+        android:id="@+id/mainDailyActivityFragment"
+        android:name="com.scholiq.activity.student.dailyActivity.MainDailyActivityFragment"
+        android:label="Daily Activity">
+
+        <argument
+            android:name="activityType"
+            app:argType="string"
+            app:nullable="false" />
+
+        <action
+            android:id="@+id/action_mainDailyActivityFragment_to_studentHomeFragment"
+            app:destination="@id/studentHomeFragment" />
+    </fragment>
+
+    <!-- Inbox Mail Navigation -->
+    <navigation
+        android:id="@+id/navigation_inbox"
+        app:startDestination="@id/inboxMailFragment">
+
+        <fragment
+            android:id="@+id/inboxMailFragment"
+            android:name="com.scholiq.activity.common.message.mail.inbox.InboxMailFragment"
+            android:label="InboxMailFragment">
+
+            <action
+                android:id="@+id/action_inboxMailFragment_to_messageDetailFragment"
+                app:destination="@id/messageDetailFragment" />
+
+            <action
+                android:id="@+id/action_inboxMailFragment_to_mainMailFragment"
+                app:destination="@id/mainMailFragment" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/messageDetailFragment"
+            android:name="com.scholiq.activity.common.message.mail.inbox.MessageDetailFragment"
+            android:label="MessageDetailFragment">
+
+            <action
+                android:id="@+id/action_messageDetailFragment_to_inboxMailFragment"
+                app:destination="@id/inboxMailFragment" />
+        </fragment>
+    </navigation>
+
+    <!-- Sent Mail Navigation -->
+    <navigation
+        android:id="@+id/navigation_sent"
+        app:startDestination="@id/sentMailFragment">
+
+        <fragment
+            android:id="@+id/sentMailFragment"
+            android:name="com.scholiq.activity.common.message.mail.sent.SentMailFragment"
+            android:label="SentMailFragment">
+
+            <action
+                android:id="@+id/action_sentMailFragment_to_sentMailDetailsFragment"
+                app:destination="@id/sentMailDetailsFragment" />
+
+            <action
+                android:id="@+id/action_sentMailFragment_to_mainMailFragment"
+                app:destination="@id/mainMailFragment" />
+        </fragment>
+
+        <fragment
+            android:id="@+id/sentMailDetailsFragment"
+            android:name="com.scholiq.activity.common.message.mail.sent.SentMailDetailsFragment"
+            android:label="SentMailDetailsFragment">
+
+            <action
+                android:id="@+id/action_sentMailDetailsFragment_to_sentMailFragment"
+                app:destination="@id/sentMailFragment" />
+        </fragment>
+    </navigation>
+
+</navigation>

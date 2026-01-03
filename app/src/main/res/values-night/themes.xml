@@ -1,0 +1,21 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Background color for light and dark modes -->
+        <item name="android:windowBackground">@color/white_variant</item> <!-- Sets the background for windows -->
+        <item name="android:colorBackground">@color/white_variant</item> <!-- Sets general background color -->
+
+        <!-- Text color for both light and dark modes -->
+        <item name="android:textColor">@color/black</item> <!-- Default text color -->
+        <item name="android:textColorPrimary">@color/black</item> <!-- Primary text color -->
+
+        <!-- Ensure compatibility with modern Material3 components -->
+        <item name="colorSurface">@color/white_variant</item> <!-- Background for cards, dialogs, etc. -->
+        <item name="colorOnSurface">@color/black</item> <!-- Text color on surfaces -->
+
+        <!-- Colors for primary and secondary text in case you want to customize them -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorOnPrimary">@color/white_variant</item>
+    </style>
+</resources>

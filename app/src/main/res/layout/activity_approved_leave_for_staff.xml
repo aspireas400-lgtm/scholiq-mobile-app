@@ -1,0 +1,119 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/lightGrey"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <!-- Type Selection Spinner -->
+    <TextView
+        android:id="@+id/typeSpinnerLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/select_type"
+        android:textSize="16sp"
+        android:textColor="@color/darkGrey"
+        android:layout_marginBottom="8dp" />
+
+    <Spinner
+        android:id="@+id/typeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:spinnerMode="dropdown" />
+
+    <!-- Class Spinner -->
+    <TextView
+        android:id="@+id/classSpinnerLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/select_class"
+        android:textSize="16sp"
+        android:textColor="@color/darkGrey"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp" />
+
+    <Spinner
+        android:id="@+id/classSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"
+        android:spinnerMode="dropdown" />
+
+    <!-- Section Spinner -->
+    <TextView
+        android:id="@+id/sectionSpinnerLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/select_section"
+        android:textSize="16sp"
+        android:textColor="@color/darkGrey"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp" />
+
+    <Spinner
+        android:id="@+id/sectionSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"
+        android:spinnerMode="dropdown" />
+
+    <!-- No Data Text -->
+    <TextView
+        android:id="@+id/noDataText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/no_pending_leave"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkGrey"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"
+        android:padding="10dp" />
+
+    <LinearLayout
+        android:id="@+id/skeletonLoader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Skeleton Views -->
+        <View
+            android:layout_width="100dp"
+            android:layout_height="20dp"
+            android:background="@drawable/skeleton_background"
+            android:layout_marginBottom="8dp" />
+
+        <View
+            android:layout_width="100dp"
+            android:layout_height="20dp"
+            android:background="@drawable/skeleton_background"
+            android:layout_marginBottom="8dp" />
+
+        <View
+            android:layout_width="100dp"
+            android:layout_height="20dp"
+            android:background="@drawable/skeleton_background"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+
+    <!-- RecyclerView to Display Leave Applications -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/leaveApplicationsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:layout_marginTop="10dp"
+        android:padding="8dp"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

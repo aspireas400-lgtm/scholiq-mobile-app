@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background color -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E0E0E0" /> <!-- Light gray color -->
+            <corners android:radius="8dp" /> <!-- Rounded corners -->
+        </shape>
+    </item>
+
+    <!-- Placeholder icon -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/ic_image_placeholder" /> <!-- Replace with your icon -->
+    </item>
+
+</layer-list>

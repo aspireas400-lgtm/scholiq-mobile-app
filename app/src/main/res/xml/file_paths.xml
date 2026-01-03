@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Access external files -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- Access cached images -->
+    <cache-path
+        name="cached_images"
+        path="." />
+
+    <cache-path
+        name="shared_images"
+        path="images/" />
+    <external-path
+        name="downloads"
+        path="Download" />
+    <external-files-path
+        name="app_downloads"
+        path="Download/ScholiqFiles" />
+
+    <cache-path
+        name="study_materials"
+        path="study_materials/" />
+
+</paths>

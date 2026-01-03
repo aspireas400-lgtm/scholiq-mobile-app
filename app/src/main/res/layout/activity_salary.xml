@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.admin.salary.CreateSalaryActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <Spinner
+                android:id="@+id/spinnerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/select_name" />
+
+            <Spinner
+                android:id="@+id/spinnerMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/months_array"
+                android:hint="@string/month" />
+
+            <EditText
+                android:id="@+id/editMonthlySalary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/monthly_salary"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/editBasicSalary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/basic_salary"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/editDeductions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/deductions"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/editNetSalary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/net_salary"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/editTotalSubmission"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/total_submission"
+                android:inputType="numberDecimal" />
+
+            <Spinner
+                android:id="@+id/spinnerPaymentMode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:entries="@array/payment_modes"
+                android:hint="@string/payment_mode" />
+
+            <EditText
+                android:id="@+id/editTransactionId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/transaction_id" />
+
+            <EditText
+                android:id="@+id/editComment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/comment" />
+
+            <EditText
+                android:id="@+id/editAmountInWords"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/amount_in_words" />
+
+            <EditText
+                android:id="@+id/editUPI"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/upi" />
+
+            <EditText
+                android:id="@+id/editBankAccountNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/bank_account_number" />
+
+            <EditText
+                android:id="@+id/editBankIfsc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/bank_ifsc" />
+
+            <EditText
+                android:id="@+id/editBankAccountName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:focusable="false"
+                android:hint="@string/bank_account_name" />
+
+            <ImageButton
+                android:id="@+id/btnUploadFile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="?android:attr/selectableItemBackground"
+                android:contentDescription="@string/upload_file"
+                android:src="@drawable/ic_upload" />
+
+            <LinearLayout
+                android:id="@+id/file_item_layout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/background_file_item"
+                android:orientation="horizontal"
+                android:padding="8dp">
+                <TextView
+                    android:id="@+id/file_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/example_file"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+                <Button
+                    android:id="@+id/btn_remove_file"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="?attr/colorError"
+                    android:text="@string/remove"
+                    android:textColor="@android:color/white" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="16dp">
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/save"
+                    android:layout_marginEnd="16dp" />
+
+                <Button
+                    android:id="@+id/btnClear"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clear" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
